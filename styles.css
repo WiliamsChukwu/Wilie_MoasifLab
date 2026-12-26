@@ -21,7 +21,7 @@
 .not-found .hero-equation{font-size:64px}
 @media(max-width:600px){.timeline article{grid-template-columns:82px 1fr}.profile-links{gap:8px 16px}}
 
-/* Downloads page */
+/* Download CV page */
 .cv-action{margin:18px 0 0}
 .download-card{display:flex;gap:22px;align-items:flex-start;max-width:760px;padding:28px;background:var(--card);border:1px solid var(--line)}
 .download-card .line-icon{float:none;margin:2px 0 0;font-size:38px}

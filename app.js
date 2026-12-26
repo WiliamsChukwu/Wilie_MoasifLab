@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const D=window.SITE, DOMAIN='https://williamschukwu.com';
-const paths=[['Home','/'],['About','/about'],['Research','/research'],['Teaching','/teaching'],['Service & Outreach','/service-outreach'],['Awards','/awards'],['Mentoring','/mentoring'],['Conferences & Workshops','/conferences-workshops'],['MOSAIF Lab','/mosaif-lab'],['Downloads','/downloads']];
+const paths=[['Home','/'],['About','/about'],['Research','/research'],['Teaching','/teaching'],['Service & Outreach','/service-outreach'],['Awards','/awards'],['Mentoring','/mentoring'],['Conferences & Workshops','/conferences-workshops'],['MOSAIF Lab','/mosaif-lab'],['Download CV','/downloads']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function route(){let p=decodeURI(location.pathname).replace(/\/$/,'')||'/';return D.pages[p]?p:null}
@@ -61,7 +61,7 @@ function notFound(){
 function setMeta(name,content,attr='name'){const el=document.querySelector(`meta[${attr}="${name}"]`);if(el)el.content=content}
 function render(){
  const path=route(), p=path?D.pages[path]:null;
- const pageNames={'/about':'About','/research':'Research','/teaching':'Teaching','/service-outreach':'Service & Outreach','/awards':'Awards & Research Support','/mentoring':'Mentoring','/conferences-workshops':'Conferences & Workshops','/mosaif-lab':'MOSAIF Lab','/downloads':'Downloads'}; const title=!path?'Page not found | Chidozie Williams Chukwu, PhD':path==='/'?'Chidozie Williams Chukwu, PhD | Mathematics, AI and Public Health':(pageNames[path]||p.title)+' | Chidozie Williams Chukwu, PhD';
+ const pageNames={'/about':'About','/research':'Research','/teaching':'Teaching','/service-outreach':'Service & Outreach','/awards':'Awards & Research Support','/mentoring':'Mentoring','/conferences-workshops':'Conferences & Workshops','/mosaif-lab':'MOSAIF Lab','/downloads':'Download CV'}; const title=!path?'Page not found | Chidozie Williams Chukwu, PhD':path==='/'?'Chidozie Williams Chukwu, PhD | Mathematics, AI and Public Health':(pageNames[path]||p.title)+' | Chidozie Williams Chukwu, PhD';
  const description=p?p.intro:'The requested page could not be found on the academic website of Chidozie Williams Chukwu, PhD.';
  const canonicalUrl=DOMAIN+(path||location.pathname);
  document.title=title;

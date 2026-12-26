@@ -96,7 +96,7 @@ window.SITE={
  '/awards':{title:'Recognizing Excellence.',accent:'Excellence.',label:'AWARDS',desc:'Grants, fellowships, and research support',intro:'Selected grants, fellowships, travel awards, and research support recognising work in mathematical biology, student research, and scholarly dissemination.'},
  '/mentoring':{title:'Inspiring the Next Generation.',accent:'Next Generation.',label:'MENTORING',desc:'Growing independent researchers',intro:'I mentor undergraduate and graduate researchers in mathematical modelling, computation, data analysis, and scientific communication.'},
  '/conferences-workshops':{title:'Connecting Ideas. Advancing Science.',accent:'Advancing Science.',label:'CONFERENCES & WORKSHOPS',desc:'Talks, seminars, and scientific exchange',intro:'Selected invited talks, seminars, conference presentations, and scientific sessions I have organised.'},
- '/downloads':{title:'Downloads.',accent:'Downloads.',label:'DOWNLOADS',desc:'Curriculum vitae and academic profiles',intro:'Download my current curriculum vitae and find links to my academic profiles.'},
+ '/downloads':{title:'Download CV.',accent:'CV.',label:'DOWNLOAD CV',desc:'Curriculum vitae and academic profiles',intro:'Download my current curriculum vitae and find links to my academic profiles.'},
  '/mosaif-lab':{title:'Mathematics. Intelligence. Health.',accent:'Intelligence. Health.',label:'MOSAIF LAB',desc:'Mathematical Modeling, Optimization, Statistics, and AI for Health',intro:'MOSAIF Lab brings mathematical modeling, optimal control, data analysis, and machine learning to public health and biomedical applications. The lab’s work connects rigorous methods with questions that matter for healthier societies.'}
  }
 };
