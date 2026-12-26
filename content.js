@@ -91,6 +91,8 @@ window.SITE={
   ['Research community','Mentoring, student research dissemination, and interdisciplinary collaboration across mathematics, public health, and data science.']
  ],
  specialIssues:[
+  {title:'Computational and Modeling Approaches for Infectious Disease Control and Therapeutics',journal:'Science Progress (SAGE)',role:'Lead Guest Editor · June 2025–June 2026',link:'https://journals.sagepub.com/toc/SCI/current'},
+  {title:'Advances in Mathematical Modeling and Optimal Control of Infectious Diseases',journal:'Journal of Biological Dynamics',role:'Lead Guest Editor · May 2026–present',deadline:'Submission deadline: May 30, 2027',link:'https://www.tandfonline.com/journals/tjbd20/special-issues'},
   {title:'Beyond Outbreak Detection: Intelligent Surveillance, Predictive Analytics and Interventions',journal:'Infectious Disease Modelling',role:'Managing Guest Editor, with Folashade B. Agusto',deadline:'Submission deadline: July 30, 2027',link:'https://www.keaipublishing.com/en/journals/infectious-disease-modelling/call-for-papers/special-issue-on-beyond-outbreak-detection-intelligent-surveillance-predictive-analytics-and-interventions/'},
   {title:'AI-Driven Healthcare',journal:'Applied Sciences',role:'Guest Editor, with George Obaido',link:'https://www.mdpi.com/journal/applsci/special_issues/M8I68904AW'},
   {title:'Mathematical Biology and Its Applications to Disease Modeling',journal:'Mathematics',role:'Guest Editor',link:'https://www.mdpi.com/journal/mathematics/special_issues/1QZZ97K51A'},
