@@ -41,7 +41,7 @@ window.SITE={
   ['MTH 381 · Individual Study','Wake Forest University · Supervised individual mathematical study.','✎'],
   ['MTH 165 · Problem-Solving Seminar','Wake Forest University · Mathematical problem solving and reasoning.','∑']
  ],
- members:[['Raiba Chowhudry','MOSAIF Lab member'],['Andrew Dunford','MOSAIF Lab member'],['George Obaido','MOSAIF Lab member'],['Fatmawati','MOSAIF Lab member']],
+ members:[['Raiba Chowhudry','MOSAIF Lab member'],['Andrew Dunford','MOSAIF Lab member'],['George Obaido','MOSAIF Lab member'],['Fatmawati','Associate member']],
  pillars:['Disease Modeling','Optimal Control','Health Data Analytics','AI for Health','Training & Capacity Building'],
  publications:[
   {year:"2026",authors:"Gondim, A., Chukwu, C. W., Agusto, F. B., & Ologbonyo, J.",title:"Insights on United States cumulative measles cases during the 2026 outbreak using ARIMA and generalized linear models",venue:"Frontiers in Epidemiology, 6, 1921780",doi:"10.3389/fepid.2026.1921780",type:"Journal article",area:"Mathematical Biology"},
