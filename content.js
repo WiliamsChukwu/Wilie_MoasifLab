@@ -23,7 +23,6 @@ window.SITE={
   ['Machine learning for biomedical problems','Interpretable machine learning and statistical learning for health diagnosis and population-health questions.'],
   ['Foodborne and environmental transmission','Models linking contaminated food, vectors, households, and population-level infection dynamics.'],
   ['Student research and computation','Mentored undergraduate and graduate projects that combine mathematical modelling, Python, MATLAB, R, and data analysis.'],
-  ['Open research code','Selected code and research materials are shared through GitHub as projects reach a form suitable for public use.']
  ],
  courses:[
   ['MATH 4890 · Computational Epidemiology','Georgia Southern University · Mathematical modeling and data analysis of infectious diseases.','⌁'],
@@ -41,7 +40,7 @@ window.SITE={
   ['MTH 381 · Individual Study','Wake Forest University · Supervised individual mathematical study.','✎'],
   ['MTH 165 · Problem-Solving Seminar','Wake Forest University · Mathematical problem solving and reasoning.','∑']
  ],
- members:[['Raiba Chowhudry','MOSAIF Lab member'],['Andrew Dunford','MOSAIF Lab member'],['George Obaido','MOSAIF Lab member'],['Fatmawati','Associate member']],
+ members:[['Raiba Chowhudry','MOSAIF Lab member'],['Andrew Dunford','MOSAIF Lab member'],['George Obaido','MOSAIF Lab member'],['Fatmawati','Associate member'],['Fola Agusto','Associate member']],
  pillars:['Disease Modeling','Optimal Control','Health Data Analytics','AI for Health','Training & Capacity Building'],
  publications:[
   {year:"2026",authors:"Gondim, A., Chukwu, C. W., Agusto, F. B., & Ologbonyo, J.",title:"Insights on United States cumulative measles cases during the 2026 outbreak using ARIMA and generalized linear models",venue:"Frontiers in Epidemiology, 6, 1921780",doi:"10.3389/fepid.2026.1921780",type:"Journal article",area:"Mathematical Biology"},
