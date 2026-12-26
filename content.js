@@ -6,6 +6,7 @@ window.SITE={
   ['ORCID','https://orcid.org/0000-0002-2780-5357'],
   ['GitHub','https://github.com/WiliamsChukwu']
  ],
+ cv:{label:'Curriculum Vitae',file:'/downloads/Chidozie-Williams-Chukwu-CV.pdf',filename:'Chidozie-Williams-Chukwu-CV.pdf',format:'PDF · 5 pages',updated:'December 2026',description:'Appointments, education, teaching, selected publications, grants and fellowships, mentoring, talks, and professional service.'},
  intro:'I am a mathematician working at the interface of mathematics, computation, and public health. My research develops and applies mathematical models, data-driven methods, and optimal control to understand and address complex health challenges.',
  bio:'I am an Assistant Professor of Mathematics at Georgia Southern University. My work lies at the intersection of mathematical biology, optimal control, machine learning, and computational mathematics, with a focus on infectious disease dynamics, public health, and complex systems. I earned my PhD in Applied Mathematics from the University of Johannesburg in 2021, with a thesis on modelling listeriosis disease dynamics and its interventions.',
  research:[
@@ -95,6 +96,7 @@ window.SITE={
  '/awards':{title:'Recognizing Excellence.',accent:'Excellence.',label:'AWARDS',desc:'Grants, fellowships, and research support',intro:'Selected grants, fellowships, travel awards, and research support recognising work in mathematical biology, student research, and scholarly dissemination.'},
  '/mentoring':{title:'Inspiring the Next Generation.',accent:'Next Generation.',label:'MENTORING',desc:'Growing independent researchers',intro:'I mentor undergraduate and graduate researchers in mathematical modelling, computation, data analysis, and scientific communication.'},
  '/conferences-workshops':{title:'Connecting Ideas. Advancing Science.',accent:'Advancing Science.',label:'CONFERENCES & WORKSHOPS',desc:'Talks, seminars, and scientific exchange',intro:'Selected invited talks, seminars, conference presentations, and scientific sessions I have organised.'},
+ '/downloads':{title:'Downloads.',accent:'Downloads.',label:'DOWNLOADS',desc:'Curriculum vitae and academic profiles',intro:'Download my current curriculum vitae and find links to my academic profiles.'},
  '/mosaif-lab':{title:'Mathematics. Intelligence. Health.',accent:'Intelligence. Health.',label:'MOSAIF LAB',desc:'Mathematical Modeling, Optimization, Statistics, and AI for Health',intro:'MOSAIF Lab brings mathematical modeling, optimal control, data analysis, and machine learning to public health and biomedical applications. The lab’s work connects rigorous methods with questions that matter for healthier societies.'}
  }
 };

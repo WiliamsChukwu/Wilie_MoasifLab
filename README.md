@@ -2,7 +2,7 @@
 
 Live site: https://williamschukwu.com/
 
-This is a lightweight static website with nine navigable routes. It uses plain HTML, CSS, and JavaScript, with no build step or package installation.
+This is a lightweight static website with ten navigable routes. It uses plain HTML, CSS, and JavaScript, with no build step or package installation.
 
 ## Run locally
 
@@ -16,7 +16,9 @@ Then open `http://localhost:8000`. Direct visits to routes such as `/about` rely
 
 ## Update academic content
 
-Edit `content.js` for the site profile, research themes, projects, courses, selected publications, appointments, service, awards, mentoring, talks, and page introductions. Publication entries include authors, year, title, venue, type, and research area; the research page search, filters, details toggle, and copy-citation button use those fields.
+The Downloads page (`/downloads`) links to the public CV at `downloads/Chidozie-Williams-Chukwu-CV.pdf` (December 2026). Replace that PDF when the CV is updated and update the `cv.updated` date in `content.js`. The public CV omits private contact details.
+
+Edit `content.js` for the site profile, downloads, research themes, projects, courses, selected publications, appointments, service, awards, mentoring, talks, and page introductions. Publication entries include authors, year, title, venue, type, and research area; the research page search, filters, details toggle, and copy-citation button use those fields.
 
 Edit `app.js` for routing, page structure, metadata updates, and interactions. Edit `styles.css` for the White, Dark, and Signature Color themes and responsive layout. The portrait used on the About page is `Chidozie-Williams-Chukwu-PhD-Fac-Headshot.avif`.
 
