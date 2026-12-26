@@ -24,6 +24,11 @@ window.SITE={
   ['Foodborne and environmental transmission','Models linking contaminated food, vectors, households, and population-level infection dynamics.'],
   ['Student research and computation','Mentored undergraduate and graduate projects that combine mathematical modelling, Python, MATLAB, R, and data analysis.'],
  ],
+ selectedProjects:[
+  {title:'Forecasting and Modeling the Impact of COVID-19 Epidemic in South Africa and India',description:'COVID-19 modeling predicting the effect of pharmaceutical and non-pharmaceutical interventions.',image:'/projects/covid-south-africa-india.jpg',alt:'COVID-19 cumulative cases model graph',link:'https://www.hindawi.com/journals/cmmm/2022/3869330/'},
+  {title:'An Interpretable Machine Learning Approach for Hepatitis B Diagnosis',description:'Machine learning application to disease modeling of Hepatitis B diagnosis.',image:'/projects/hepatitis-b-roc.jpg',alt:'Hepatitis B diagnosis ROC curve',link:'https://www.mdpi.com/2076-3417/12/21/11127'},
+  {title:'Modelling Listeriosis Disease Dynamics and Its Interventions',description:'PhD project modeling human, environmental, and food-chain transmission and intervention strategies.',image:'/projects/listeriosis-transmission.jpg',alt:'Listeriosis transmission diagram',link:'https://www.proquest.com/docview/2616979972'}
+ ],
  courses:[
   ['MATH 4890 · Computational Epidemiology','Georgia Southern University · Mathematical modeling and data analysis of infectious diseases.','⌁'],
   ['MATH 5441 · Financial Mathematics','Georgia Southern University · Interest theory, annuities, loans, bonds, and mathematical models in finance.','$'],
@@ -85,6 +90,13 @@ window.SITE={
   ['Conference leadership','Lead organizer of an AMS Sectional Meeting special session and co-organizer of a Society for Mathematical Biology minisymposium.'],
   ['Research community','Mentoring, student research dissemination, and interdisciplinary collaboration across mathematics, public health, and data science.']
  ],
+ specialIssues:[
+  {title:'Beyond Outbreak Detection: Intelligent Surveillance, Predictive Analytics and Interventions',journal:'Infectious Disease Modelling',role:'Managing Guest Editor, with Folashade B. Agusto',deadline:'Submission deadline: July 30, 2027',link:'https://www.keaipublishing.com/en/journals/infectious-disease-modelling/call-for-papers/special-issue-on-beyond-outbreak-detection-intelligent-surveillance-predictive-analytics-and-interventions/'},
+  {title:'AI-Driven Healthcare',journal:'Applied Sciences',role:'Guest Editor, with George Obaido',link:'https://www.mdpi.com/journal/applsci/special_issues/M8I68904AW'},
+  {title:'Mathematical Biology and Its Applications to Disease Modeling',journal:'Mathematics',role:'Guest Editor',link:'https://www.mdpi.com/journal/mathematics/special_issues/1QZZ97K51A'},
+  {title:'Fractional Epidemic Models: Theory, Computation and Applications',journal:'Fractal and Fractional',role:'Guest Editor, with Dawit Denu and Seth Kermausuor',deadline:'Submission deadline: July 31, 2027',link:'https://www.mdpi.com/journal/fractalfract/special_issues/DO3N1K71PN'},
+  {title:'Mathematical and Fractional-Order Modeling for Infectious and Non-Infectious Diseases',journal:'Fractal and Fractional',role:'Guest Editor, with Fatmawati',link:'https://www.mdpi.com/journal/fractalfract/special_issues/MFOMINDE'}
+ ],
  awards:[
   ['2026','COSM Summer Undergraduate Research Fellowship','Principal Investigator · $4,000 awarded'],
   ['2026','AMS–Simons Travel Grant','$3,300 awarded'],
@@ -109,6 +121,7 @@ window.SITE={
   {year:'2025',date:'Jul 2025',type:'Conference organization',title:'Modeling Complex Dynamics in Biological Processes: From Cellular Mechanics to Population-Level Dynamics',venue:'Co-organizer, Society for Mathematical Biology Annual Meeting, Edmonton, Canada'},
   {year:'2025',date:'Mar 2025',type:'Invited talk',title:'The Role of Mathematical Biology in Predicting and Controlling Infectious Diseases',venue:'Georgia Southern University'},
   {year:'2024',date:'May 2024',type:'Conference presentation',title:'Predicting the Pandemic: Unmasking the Numbers Behind Social Distancing in South Africa’s COVID-19 Response',venue:'Biology and Medicine Through Mathematics Conference, Virginia Commonwealth University'}
+ ,{year:'2023',date:'May–Jun 2023',type:'Conference talk',title:'Analysis of Two-Group Malaria Model Incorporating Vaccination and Optimal Control',venue:'The 13th AIMS Conference on Dynamical Systems, Differential Equations and Applications, Wilmington, NC, USA',image:'/projects/aims-malaria-talk.jpg'}
  ],
  pages:{
  '/':{title:'The patterns behind public health.',accent:'public health.',label:'MATHEMATICS × DATA × HEALTHIER SOCIETIES',desc:'Modeling. Learning. Healthier Futures.',intro:'Research at the intersection of mathematical biology, optimal control, machine learning, and computational mathematics—with applications to infectious disease dynamics and public health.'},
