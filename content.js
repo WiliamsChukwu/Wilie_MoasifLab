@@ -27,6 +27,7 @@ window.SITE={
  ],
  courses:[
   ['MATH 4890 · Computational Epidemiology','Georgia Southern University · Mathematical modeling and data analysis of infectious diseases.','⌁'],
+  ['MATH 5441 · Financial Mathematics','Georgia Southern University · Interest theory, annuities, loans, bonds, and mathematical models in finance.','$'],
   ['MATH 2160 · Elementary Linear Algebra','Georgia Southern University · Vector spaces, linear transformations, and matrix methods.','[ ]'],
   ['MATH 2242 · Calculus II','Georgia Southern University · Integration, sequences and series, and applications.','∫'],
   ['STAT 1401 · Elementary Statistics','Georgia Southern University · Probability, inference, and data analysis.','∿'],
