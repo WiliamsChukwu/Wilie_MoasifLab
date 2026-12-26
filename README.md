@@ -1,25 +1,29 @@
-# Dr. Chidozie Williams Chukwu — academic website
+# Chidozie Williams Chukwu, PhD — academic website
 
-This is a lightweight static site with nine navigable routes. It uses plain HTML, CSS, JavaScript, and SVG artwork, so there is no build step or package installation.
+Live site: https://williamschukwu.com/
+
+This is a lightweight static website with nine navigable routes. It uses plain HTML, CSS, and JavaScript, with no build step or package installation.
 
 ## Run locally
 
-Serve this directory with any static web server. For example, with Python installed, run `python -m http.server 8000` in this folder and open `http://localhost:8000`. The included `_redirects` file provides single-page route fallback on hosts that support the Netlify redirects format. Configure equivalent rewrites on other static hosts so paths such as `/about` serve `index.html`.
+Serve this directory with any static web server. For example:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000`. Direct visits to routes such as `/about` rely on the host's single-page-application fallback; in production this is configured in `wrangler.jsonc` through Cloudflare Workers static assets (`not_found_handling: "single-page-application"`).
 
 ## Update academic content
 
-Edit `content.js`. The `research`, `courses`, `timeline`, and `publications` arrays provide the initial structured content. Add optional fields to these objects as needed, then update the rendering in `app.js` to display the fields.
+Edit `content.js` for the site profile, research themes, projects, courses, selected publications, appointments, service, awards, mentoring, talks, and page introductions. Publication entries include authors, year, title, venue, type, and research area; the research page search, filters, details toggle, and copy-citation button use those fields.
 
-The supplied publications and academic timeline are marked as initial references in the interface. Confirm authorship, journal/conference, dates, links, and metadata before changing a publication's `verified` value or presenting complete citation information. Do not add unverified awards, events, collaborators, student names, or affiliations. The other pages deliberately have clear update points rather than invented academic records.
+Edit `app.js` for routing, page structure, metadata updates, and interactions. Edit `styles.css` for the White, Dark, and Signature Color themes and responsive layout. The portrait used on the About page is `Chidozie-Williams-Chukwu-PhD-Fac-Headshot.avif`.
 
-Update `SITE.email`, institutional details, and the Person metadata in `index.html` if any supplied information changes. Replace `example.org` in canonical, Open Graph deployment settings, `robots.txt`, and `sitemap.xml` with the final site domain before launch. Upload a valid CV before adding a download link.
+Canonical URLs, Open Graph metadata, `robots.txt`, and `sitemap.xml` use the production domain `williamschukwu.com`. Keep them in sync if the domain changes.
 
-## Appearance and interaction
+## Deployment
 
-The header offers White, Dark, and Signature Colour themes. Selection persists in local storage and an early inline script applies it before the main interface paints. Routes share navigation and footer. Publication search and year, area, and type filters are available on the Research page. Expandable details explicitly identify bibliographic information that still needs confirmation. Event year filtering is prepared for dated entries as they are added.
+The source repository is https://github.com/WiliamsChukwu/Wilie_MoasifLab and the site is hosted through Cloudflare. Review changes locally, commit them to the repository's `main` branch, and push to GitHub; the connected Cloudflare deployment then publishes the updated static assets. Confirm the production deployment in the Cloudflare dashboard after pushing.
 
-The mathematical surface, contour lines, network globe, and course marks are original decorative SVGs; they do not depict research results. `Chidozie-Williams-Chukwu-PhD-Fac-Headshot.avif` is the supplied portrait, used only on About.
-
-## Deployment notes
-
-This project is deployment-ready as static files, but canonical URLs currently use the `example.org` placeholder and must be replaced. Google Fonts are loaded from Google Fonts when online; system serif and sans-serif fallbacks are provided. Check final contrast and the portrait rendering in the selected host/browser before launch.
+`wrangler.jsonc` names the Cloudflare Worker `wilie-moasiflab`, serves the repository root as static assets, and enables single-page-application fallback so routes such as `/research` and `/teaching` load correctly.
