@@ -96,7 +96,6 @@ window.SITE={
   {title:'Beyond Outbreak Detection: Intelligent Surveillance, Predictive Analytics and Interventions',journal:'Infectious Disease Modelling',role:'Managing Guest Editor, with Folashade B. Agusto',deadline:'Submission deadline: July 30, 2027',link:'https://www.keaipublishing.com/en/journals/infectious-disease-modelling/call-for-papers/special-issue-on-beyond-outbreak-detection-intelligent-surveillance-predictive-analytics-and-interventions/'},
   {title:'AI-Driven Healthcare',journal:'Applied Sciences',role:'Guest Editor, with George Obaido',link:'https://www.mdpi.com/journal/applsci/special_issues/M8I68904AW'},
   {title:'Mathematical Biology and Its Applications to Disease Modeling',journal:'Mathematics',role:'Guest Editor',link:'https://www.mdpi.com/journal/mathematics/special_issues/1QZZ97K51A'},
-  {title:'Fractional Epidemic Models: Theory, Computation and Applications',journal:'Fractal and Fractional',role:'Guest Editor, with Dawit Denu and Seth Kermausuor',deadline:'Submission deadline: July 31, 2027',link:'https://www.mdpi.com/journal/fractalfract/special_issues/DO3N1K71PN'},
   {title:'Mathematical and Fractional-Order Modeling for Infectious and Non-Infectious Diseases',journal:'Fractal and Fractional',role:'Guest Editor, with Fatmawati',link:'https://www.mdpi.com/journal/fractalfract/special_issues/MFOMINDE'}
  ],
  awards:[
