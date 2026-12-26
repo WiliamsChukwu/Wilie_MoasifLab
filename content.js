@@ -32,7 +32,12 @@ window.SITE={
   ['STAT 1401 · Elementary Statistics','Georgia Southern University · Probability, inference, and data analysis.','∿'],
   ['MATH 1111 · College Algebra','Georgia Southern University · Functions, equations, and quantitative problem solving.','ƒ'],
   ['MAT 140 · Discrete Mathematics / Graph Theory','DePaul University · Logic, combinatorics, and graph-theoretic reasoning.','◇'],
-  ['MAT 120 · Quantitative Reasoning','DePaul University · Mathematical reasoning for everyday and civic decision-making.','%']
+  ['MAT 120 · Quantitative Reasoning','DePaul University · Mathematical reasoning for everyday and civic decision-making.','%'],
+  ['MTH 111 · Calculus with Analytical Geometry I','Wake Forest University · Limits, derivatives, integrals, and analytical geometry.','∫'],
+  ['MTH 121 · Linear Algebra','Wake Forest University · Matrices, vector spaces, and linear transformations.','⊞'],
+  ['MTH 251 · Ordinary Differential Equations','Wake Forest University · Modeling and solving ordinary differential equations.','∂'],
+  ['MTH 381 · Individual Study','Wake Forest University · Supervised individual mathematical study.','✎'],
+  ['MTH 165 · Problem-Solving Seminar','Wake Forest University · Mathematical problem solving and reasoning.','∑']
  ],
  pillars:['Disease Modeling','Optimal Control','Health Data Analytics','AI for Health','Training & Capacity Building'],
  publications:[
