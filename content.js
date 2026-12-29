@@ -22,6 +22,9 @@ window.SITE={
   ['Forecasting and early warning','Time-series and hybrid modelling approaches for anticipating outbreak trajectories and evaluating vaccination and intervention scenarios.'],
   ['Machine learning for biomedical problems','Interpretable machine learning and statistical learning for health diagnosis and population-health questions.'],
   ['Foodborne disease and One Health','Models linking contaminated food, vectors, households, and population-level infection dynamics.'],
+  ['Postdoctoral research','Transmission models of HIV, HCV, and COVID-19 among people who inject drugs with Prof. Natasha Martin at UC San Diego; infectious-disease modeling with Prof. Fatmawati at Universitas Airlangga.'],
+  ['PhD thesis','Modelling listeriosis disease dynamics and its interventions, supervised by Prof. Farai Nyabadza at the University of Johannesburg.'],
+  ['Computing and teaching software','Python, MATLAB, R, Mathematica, Maple, Sage, LaTeX, PKanalix, Monolix, Canvas, D2L, WebAssign, WeBWorK, and Blackboard Collaborate.'],
   ['Student research and mentoring','Mentored undergraduate and graduate projects that combine mathematical modelling, Python, MATLAB, R, and data analysis.'],
  ],
  selectedProjects:[
@@ -39,6 +42,8 @@ window.SITE={
   ['MATH 1111 · College Algebra','Georgia Southern University · Functions, equations, and quantitative problem solving.','ƒ'],
   ['MAT140 · Discrete Mathematics','DePaul University · Logic, combinatorics, and graph-theoretic reasoning.','◇'],
   ['MAT120 · Quantitative Reasoning','DePaul University · Mathematical reasoning for everyday and civic decision-making.','%'],
+  ['LSP120 · Financial Mathematics','DePaul University · Financial mathematics and quantitative decision-making.','$'],
+  ['LSP121 · Data Analysis Lab','DePaul University · Hands-on data analysis with Excel.','∿'],
   ['MTH 111 · Calculus with Analytical Geometry I','Wake Forest University · Limits, derivatives, integrals, and analytical geometry.','∫'],
   ['MTH 121 · Linear Algebra','Wake Forest University · Matrices, vector spaces, and linear transformations.','⊞'],
   ['MTH 251 · Ordinary Differential Equations','Wake Forest University · Modeling and solving ordinary differential equations.','∂'],
@@ -48,6 +53,7 @@ window.SITE={
   ['MAEB 0A1 & MAEB 0B1 · Basic Mathematics and Applications in Business','University of Johannesburg · Basic mathematics with business applications.','$'],
   ['MAT 1EA1 · Calculus of One Variable','University of Johannesburg · Differential and integral calculus of one variable.','∫'],
   ['APM 2A & APM 2B · Numerical Analysis','University of Johannesburg · Numerical methods and computational analysis.','≈']
+  ,['STA101 · Statistics','University of Johannesburg · Introductory statistics.','∿']
  ],
  members:[['Raiba Chowhudry','MOSAIF Lab member'],['Andrew Dunford','MOSAIF Lab member'],['George Obaido','MOSAIF Lab member'],['Prof. Fola Agusto, KU','Associate member'],['Prof. Fatmawati, Airlangga','Associate member']],
  pillars:['Disease Modeling','Optimal Control','Health Data Analytics','Scientific AI','Training & Capacity Building'],
@@ -78,12 +84,26 @@ window.SITE={
   {year:"2024",authors:"Chukwu, C. W., Chazuka, Z., Safdar, S., & Adila, D.",title:"Assessing syphilis transmission among MSM population incorporating low- and high-risk infection: A modeling study",venue:"Computational and Applied Mathematics, 43, 205",doi:"10.1007/s40314-024-02669-8",type:"Journal article",area:"Mathematical Biology"},
   {year:"2024",authors:"Chukwu, C. W., Tchoumi, S. Y., & Diagne, M. L.",title:"A simulation study to assess the epidemiological impact of pneumonia transmission dynamics in high-risk populations",venue:"Decision Analytics Journal, 10, 100423",doi:"10.1016/j.dajour.2024.100423",type:"Journal article",area:"Mathematical Biology"},
   {year:"2024",authors:"Adila, D., Ramadhan, D. A., Chukwu, C. W., et al.",title:"On the role of early case detection and treatment failure in controlling tuberculosis transmission: A mathematical modeling study",venue:"Communications in Biomathematical Sciences, 7(1), 61–86",doi:"10.5614/cbms.2024.7.1.4",type:"Journal article",area:"Mathematical Biology"},
+  {year:"2024",authors:"Obaido, G., Ogbuokiri, B., Chukwu, C. W., Osaye, F. J., et al.",title:"An improved ensemble method for predicting hyperchloremia in adults with diabetic ketoacidosis",venue:"IEEE Access, 12, 9536–9549",doi:"10.1109/ACCESS.2024.3351188",type:"Journal article",area:"Machine Learning"},
+  {year:"2024",authors:"Adila, D., Fardian, B. L., Chukwu, C. W., Aziz, M. H. N., & Kamalia, P. Z.",title:"Improving tuberculosis control: assessing the value of medical masks and case detection—a multi-country study with cost-effectiveness analysis",venue:"Royal Society Open Science, 11(6), 231715",doi:"10.1098/rsos.231715",type:"Journal article",area:"Optimal Control Theory"},
   {year:"2023",authors:"Gao, S., Pant, B., Chukwu, C. W., et al.",title:"A mathematical model to assess the impact of testing and isolation compliance on the transmission of COVID-19",venue:"Infectious Disease Modelling",doi:"10.1016/j.idm.2023.04.005",type:"Journal article",area:"Mathematical Biology"},
   {year:"2023",authors:"Chukwu, C. W., Nyabadza, F., & Asamoah, J. K. K.",title:"A mathematical model and optimal control of listeriosis from ready-to-eat food products",venue:"International Journal of Computing Science and Mathematics, 17(1)",doi:"10.1504/ijcsm.2023.130421",type:"Journal article",area:"Optimal Control Theory"},
+  {year:"2023",authors:"Chazuka, Z., Chukwu, C. W., & Moremedi, G. M.",title:"On modelling the in-host dynamics of HIV/HPV co-infection in the human population",venue:"Communications in Mathematical Biology and Neuroscience, 2023, Article 79",doi:"10.28919/cmbn/7912",type:"Journal article",area:"Mathematical Biology"},
+  {year:"2023",authors:"Adila, D., Awdinda, N., Farrel, H., Fatmawati, & Chukwu, C. W.",title:"Optimal control of pneumonia transmission model with seasonal factor: Learning from Jakarta incidence data",venue:"Heliyon, 9(7), e18096",doi:"10.1016/j.heliyon.2023.e18096",type:"Journal article",area:"Optimal Control Theory"},
+  {year:"2023",authors:"Fatmawati, Chukwu, C. W., Alqahtani, R. T., Alfiniyah, C., Herdicho, F. F., & Tasmi",title:"A Pontryagin’s maximum principle and optimal control model with cost-effectiveness analysis of the COVID-19 epidemic",venue:"Decision Analytics Journal, 9, 100273",doi:"10.1016/j.dajour.2023.100273",type:"Journal article",area:"Optimal Control Theory"},
+  {year:"2023",authors:"Chazuka, Z., Madubueze, C. E., Chukwu, C. W., & Chikuni, S. M. M.",title:"Stability analysis of a bacterial meningitis model with saturated incidence and treatment default",venue:"Mathematical Models and Computer Simulations, 15, 323–337",doi:"10.1134/S2070048223020187",type:"Journal article",area:"Mathematical Biology"},
+  {year:"2023",authors:"Abdala, S., Fatmawati, & Chukwu, C. W.",title:"Significance of variable viscosity for time-dependent flow of hybrid nanofluids due to spinning surface",venue:"Alexandria Engineering Journal, 71, 551–563",doi:"10.1016/j.aej.2023.03.051",type:"Journal article",area:"Computational Mathematics"},
   {year:"2022",authors:"Obaido, G., Ogbuokiri, B., Swart, T. G., et al., & Chukwu, C. W.",title:"An interpretable machine learning approach for Hepatitis B diagnosis",venue:"Applied Sciences, 12(21), 11127",doi:"10.3390/app122111127",type:"Journal article",area:"Machine Learning"},
   {year:"2022",authors:"N’konzi, J. P. N., Nyabadza, F., & Chukwu, C. W.",title:"Effect of time-varying adherence to non-pharmaceutical interventions on the occurrence of multiple epidemic waves: A modeling study",venue:"Frontiers in Public Health, 10, 1087683",doi:"10.3389/fpubh.2022.1087683",type:"Journal article",area:"Mathematical Biology"},
   {year:"2022",authors:"Madubueze, C. E., Chiazuka, Z., & Chukwu, C. W.",title:"On the mathematical modeling of schistosomiasis transmission dynamics with heterogeneous intermediate host",venue:"Frontiers in Applied Mathematics and Statistics, 8, 1020161",doi:"10.3389/fams.2022.1020161",type:"Journal article",area:"Mathematical Biology"},
   {year:"2022",authors:"Mbalilo, V. M., Chukwu, C. W., & Nyabadza, F.",title:"On the mathematical modelling and analysis of listeriosis from contaminated food products",venue:"AIP Conference Proceedings, 2498, 020023",doi:"10.1063/5.0082665",type:"Conference paper",area:"Mathematical Biology"},
+  {year:"2022",authors:"Tchoumi, S. Y., Chukwu, C. W., Diagne, M. L., et al.",title:"Optimal control of a two-group malaria transmission model with vaccination",venue:"Network Modeling Analysis in Health Informatics and Bioinformatics, 12, 7",doi:"10.1007/s13721-022-00403-0",type:"Journal article",area:"Optimal Control Theory"},
+  {year:"2022",authors:"Adila, D., Dumbela, P. A., Tasman, H., Ndii, M. Z., Fatmawati, & Chukwu, C. W.",title:"Assessing the impact of relapse, reinfection and recrudescence on malaria eradication policy: A bifurcation and optimal control analysis",venue:"Tropical Medicine and Infectious Disease, 7(10), 263",doi:"10.3390/tropicalmed7100263",type:"Journal article",area:"Optimal Control Theory"},
+  {year:"2022",authors:"Chukwu, C. W., Juga, M. L., Chazuka, Z., & Mushanyu, J.",title:"Mathematical analysis and sensitivity assessment of HIV/AIDS–listeriosis co-infection dynamics",venue:"International Journal of Applied and Computational Mathematics, 8, 251",doi:"10.1007/s40819-022-01458-3",type:"Journal article",area:"Mathematical Biology"},
+  {year:"2022",authors:"Handari, B. D., Ramadhan, R. A., Chukwu, C. W., et al.",title:"An optimal control model to understand the potential impact of the new vaccine and transmission-blocking drugs for malaria: A case study in Papua and West Papua, Indonesia",venue:"Vaccines, 10(8), 1174",doi:"10.3390/vaccines10081174",type:"Journal article",area:"Optimal Control Theory"},
+  {year:"2022",authors:"Edholm, C. J., Levy, B., Spence, L., Agusto, F. B., Chirove, F., Chukwu, C. W., et al.",title:"A vaccination model for COVID-19 in Gauteng, South Africa",venue:"Infectious Disease Modelling, 7(3), 333–345",doi:"10.1016/j.idm.2022.06.002",type:"Journal article",area:"Mathematical Biology"},
+  {year:"2022",authors:"Gatyeni, P., Chukwu, C. W., Chirove, F., Fatmawati, & Nyabadza, F.",title:"Application of optimal control to the dynamics of COVID-19 disease in South Africa",venue:"Scientific African, 17, e01268",doi:"10.1016/j.sciaf.2022.e01268",type:"Journal article",area:"Optimal Control Theory"},
+  {year:"2022",authors:"Mushanyu, J., Chukwu, C. W., Nyabadza, F., & Muchatibaya, G.",title:"Modelling the potential role of super spreaders on COVID-19 transmission dynamics",venue:"International Journal of Mathematical Modelling and Numerical Optimisation, 12(2), 191–209",doi:"10.1504/IJMMNO.2022.122123",type:"Journal article",area:"Mathematical Biology"},
   {year:"2021",authors:"Chukwu, C. W., & Nyabadza, F.",title:"Mathematical modelling of listeriosis incorporating effect of awareness programs",venue:"Mathematical Models and Computer Simulations, 13(4), 723–741",doi:"10.1134/s2070048221040116",type:"Journal article",area:"Mathematical Biology"},
   {year:"2021",authors:"Chukwu, C. W., Nyabadza, F., & Fatmawati",title:"Modeling the potential role of media campaigns on the control of listeriosis",venue:"Mathematical Biosciences and Engineering, 18(6), 7580–7601",doi:"10.3934/mbe.2021375",type:"Journal article",area:"Mathematical Biology"},
   {year:"2020",authors:"Chukwu, C. W., & Nyabadza, F.",title:"A theoretical model of listeriosis driven by cross-contamination of ready-to-eat food products",venue:"International Journal of Mathematics and Mathematical Sciences, 9207403",doi:"10.1155/2020/9207403",type:"Journal article",area:"Mathematical Biology"}
@@ -93,13 +113,20 @@ window.SITE={
   ['2024–2025','Assistant Teaching Professor','DePaul University, Chicago, Illinois'],
   ['2022–2024','Visiting Assistant Professor of Mathematics','Wake Forest University, North Carolina'],
   ['2022','Postdoctoral Research Scholar','University of California, San Diego'],
-  ['2021','PhD in Applied Mathematics','University of Johannesburg, South Africa']
+  ['2021','Postdoctoral Fellow','Universitas Airlangga, Surabaya, Indonesia'],
+  ['2019–2021','Lecturer','University of Johannesburg, South Africa'],
+  ['2021','PhD in Applied Mathematics','University of Johannesburg, South Africa'],
+  ['2018','MSc in Applied Mathematics','University of Johannesburg, South Africa'],
+  ['2014','BSc in Mathematics and Applied Mathematics','University of South Africa']
  ],
  service:[
   ['Departmental and university service','Colloquium, Curriculum, Recruitment, and Statistical Consulting Unit committees at Georgia Southern University.'],
   ['Associate Editor','Unnes Journal of Mathematics.'],
   ['Editorial Board Member','Discover Public Health and BMC Infectious Diseases.'],
   ['Guest Editor','Journal of Biological Dynamics, Applied Sciences, and Science Progress.'],
+  ['Reviewer','Mathematical Reviews / MathSciNet (American Mathematical Society), since 2023, and selected journals in mathematical biology, infectious diseases, and applied mathematics.'],
+  ['Professional affiliations','American Mathematical Society, Society for Mathematical Biology, International Society of Difference Equations, Models of Infectious Disease Agent Study (MIDAS), and Golden Key International Honour Society.'],
+  ['Community outreach','Undergraduate research judging, mathematics tutoring, MathCounts, food-distribution service, and school and community engagement in the United States and South Africa.'],
   ['Conference leadership','Lead organizer of an AMS Sectional Meeting special session and co-organizer of a Society for Mathematical Biology minisymposium.'],
  ],
  specialIssues:[
@@ -116,12 +143,19 @@ window.SITE={
   ['2026','Society for Mathematical Biology Annual Meeting Travel Grant','$750 awarded'],
   ['2026','GSU Publication Assistance Fund','$700 awarded'],
   ['2026','GSU New Faculty Travel Award','$310 awarded'],
-  ['2024–2025','AMS–Simons Travel Grant','$5,000 awarded']
+  ['2024–2025','AMS–Simons Travel Grant','$5,000 awarded'],
+  ['2024','Wake Forest University Provost Funding','$2,000 awarded'],
+  ['2023','ICERM Travel Support','$1,040 awarded'],
+  ['2023','Wake Forest University Faculty Development Funding','$1,000 awarded'],
+  ['2023','Wake Forest University Provost Travel Fund','$1,000 awarded'],
+  ['2021','Symomath Conference Publication Grant','Awarded'],
+  ['2015–2021','University of Johannesburg Postgraduate Scholarships','URC PhD International Scholarship, Global Excellence Scholarship, Faculty of Science top-up and merit bursary, and NRF Scarce Skills Scholarship']
  ],
  mentoring:[
   ['Georgia Southern University','Supervised undergraduate research on chlamydia transmission dynamics and mentored student presentations at the COSM Summer Research Showcase.'],
   ['DePaul University','Mentored undergraduate teams on data-analytic modelling of U.S. incarceration trends and the opioid epidemic.'],
   ['Wake Forest University','Mentored undergraduate projects on listeriosis dynamics, measles time-series forecasting, and syphilis transmission.'],
+  ['AIMS graduate mentoring','Co-supervised MSc research at AIMS Ghana and AIMS South Africa on public-health campaigns and alcoholism, saturated treatment, fear in COVID-19 dynamics, and selective HIV/AIDS treatment for immigrant populations in Botswana.'],
   ['Graduate mentoring','Co-supervised graduate research in mathematical modelling and statistical learning, including multinomial logistic regression.'],
   ['Student dissemination','Mentored undergraduate and graduate presentations at research showcases and conferences in biomathematics, population biology, and community-engaged research.'],
  ],
@@ -135,6 +169,16 @@ window.SITE={
   {year:'2025',date:'Mar 2025',type:'Invited talk',topic:'Mathematical Biology',title:'The Role of Mathematical Biology in Predicting and Controlling Infectious Diseases',venue:'Georgia Southern University'},
   {year:'2024',date:'May 2024',type:'Conference presentation',topic:'Infectious Disease Modeling',title:'Predicting the Pandemic: Unmasking the Numbers Behind Social Distancing in South Africa’s COVID-19 Response',venue:'Biology and Medicine Through Mathematics Conference, Virginia Commonwealth University'}
  ,{year:'2023',date:'May–Jun 2023',type:'Conference talk',topic:'Optimal Control',title:'Analysis of Two-Group Malaria Model Incorporating Vaccination and Optimal Control',venue:'The 13th AIMS Conference on Dynamical Systems, Differential Equations and Applications, Wilmington, NC, USA',image:'/projects/aims-malaria-talk.jpg'}
+  ,{year:'2024',date:'Apr 2024',type:'Invited talk',topic:'Mathematical Biology',title:'The Role of Dynamical Systems in Predicting the Control of Infectious Diseases',venue:'Howard University, Washington, DC, USA'}
+  ,{year:'2024',date:'Jan 2024',type:'Invited talk',topic:'Infectious Disease Modeling',title:'Epidemiological Modeling: A Key Tool in Disease Control',venue:'Kennesaw State University, Georgia, USA'}
+  ,{year:'2024',date:'Mar 2024',type:'Conference presentation',topic:'Infectious Disease Modeling',title:'Predicting the Pandemic: Unmasking the Numbers Behind Social Distancing in South Africa’s COVID-19 Response',venue:'103rd Annual Meeting of the Southeastern Section of the Mathematical Association of America, University of Tennessee, USA'}
+  ,{year:'2024',date:'Jan 2024',type:'Conference presentation',topic:'Optimal Control',title:'Can Key Factors Contributing to Malaria Transmission Be Controlled? A Case Study of West Sumba, Indonesia',venue:'Joint Mathematics Meetings, AMS Special Session on Dynamics and Management in Disease, San Francisco, USA'}
+  ,{year:'2023',date:'Nov 2023',type:'Invited talk',topic:'Mathematical Biology',title:'The Interplay of Mathematics and Biology in Predicting the Control of Disease Spread',venue:'Winston-Salem State University Mathematics and Statistics Club, North Carolina, USA'}
+  ,{year:'2023',date:'Apr 2023',type:'Invited talk',topic:'Optimal Control',title:'Modeling Key Factors Contributing to Malaria Transmission: A Case Study of Indonesia',venue:'MathBio Seminar, Virginia Tech, USA'}
+  ,{year:'2023',date:'Jun 2023',type:'Conference presentation',topic:'Foodborne Disease and One Health',title:'A Lesson Learned from Modeling Listeriosis of Ready-to-Eat Food Products',venue:'Mathematical and Computational Biology Workshop, ICERM / Brown University, Providence, Rhode Island, USA'}
+  ,{year:'2023',date:'Mar 2023',type:'Conference presentation',topic:'Mathematical Biology',title:'On Modeling Malaria Dynamics with Seasonal Factor',venue:'Shanks Workshop on Advances in Mathematical and Theoretical Biology, Vanderbilt University, USA'}
+  ,{year:'2022',date:'Oct 2022',type:'Keynote talk',topic:'Infectious Disease Modeling',title:'A Simulation Study of HIV/AIDS–Listeriosis Co-dynamics in the Human Population',venue:'Virtual International Research Outreach Programme (IROP-2022), Dong Thap University, Vietnam'}
+  ,{year:'2022',date:'Nov–Dec 2022',type:'Conference presentation',topic:'Mathematical Biology',title:'On the Modeling of Schistosomiasis Transmission with Intermediate Host',venue:'6th Black in AI Workshop, NeurIPS 2022, New Orleans, USA'}
  ],
  pages:{
  '/':{title:'The patterns behind public health.',accent:'public health.',label:'MATHEMATICS × DATA × HEALTHIER SOCIETIES',desc:'Modeling. Learning. Healthier Futures.',intro:'Research at the intersection of mathematical biology, optimal control, machine learning, and computational mathematics—with applications to infectious disease dynamics and public health.'},
