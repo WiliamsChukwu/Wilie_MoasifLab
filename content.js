@@ -126,6 +126,7 @@ window.SITE={
   ['Student dissemination','Mentored undergraduate and graduate presentations at research showcases and conferences in biomathematics, population biology, and community-engaged research.'],
  ],
  events:[
+  {year:'2027',date:'Mar 20–25, 2027',type:'Upcoming conference',title:'NAIRR Annual Meeting',venue:'National Artificial Intelligence Research Resource'},
   {year:'2026',date:'Sep 2026',type:'Invited talk',title:'Forecasting and Evaluating Vaccination Strategies: Hybrid Modeling of the 2025 Texas and U.S. Measles Outbreaks',venue:'Hudson Colloquium'},
   {year:'2026',date:'Sep 2026',type:'Seminar',title:'Mathematical Biology: A Key Tool in Forecasting and Controlling Infectious Diseases',venue:'University of Pretoria Statistics Seminar'},
   {year:'2026',date:'Mar 2026',type:'Conference presentation',title:'The Role of Machine Learning in Predicting Hepatitis B Disease',venue:'AMS Spring Southeastern Sectional Meeting, Georgia Southern University'},
