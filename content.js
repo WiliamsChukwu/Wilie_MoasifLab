@@ -43,7 +43,11 @@ window.SITE={
   ['MTH 121 · Linear Algebra','Wake Forest University · Matrices, vector spaces, and linear transformations.','⊞'],
   ['MTH 251 · Ordinary Differential Equations','Wake Forest University · Modeling and solving ordinary differential equations.','∂'],
   ['MTH 381 · Individual Study','Wake Forest University · Supervised individual mathematical study.','✎'],
-  ['MTH 165 · Problem-Solving Seminar','Wake Forest University · Mathematical problem solving and reasoning.','∑']
+  ['MTH 165 · Problem-Solving Seminar','Wake Forest University · Mathematical problem solving and reasoning.','∑'],
+  ['MAFT 03A & MAFT 03B · Mathematics for Teachers','University of Johannesburg · Mathematics for prospective teachers.','✎'],
+  ['MAEB 0A1 & MAEB 0B1 · Basic Mathematics and Applications in Business','University of Johannesburg · Basic mathematics with business applications.','$'],
+  ['MAT 1EA1 · Calculus of One Variable','University of Johannesburg · Differential and integral calculus of one variable.','∫'],
+  ['APM 2A & APM 2B · Numerical Analysis','University of Johannesburg · Numerical methods and computational analysis.','≈']
  ],
  members:[['Raiba Chowhudry','MOSAIF Lab member'],['Andrew Dunford','MOSAIF Lab member'],['George Obaido','MOSAIF Lab member'],['Fatmawati','Associate member'],['Fola Agusto','Associate member']],
  pillars:['Disease Modeling','Optimal Control','Health Data Analytics','Scientific AI','Training & Capacity Building'],
