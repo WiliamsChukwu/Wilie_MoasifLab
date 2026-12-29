@@ -120,7 +120,6 @@ window.SITE={
   ['Wake Forest University','Mentored undergraduate projects on listeriosis dynamics, measles time-series forecasting, and syphilis transmission.'],
   ['Graduate mentoring','Co-supervised graduate research in mathematical modelling and statistical learning, including multinomial logistic regression.'],
   ['Student dissemination','Mentored undergraduate and graduate presentations at research showcases and conferences in biomathematics, population biology, and community-engaged research.'],
-  ['Mentoring approach','Mathematical thinking, computational confidence, careful writing, and steady practice — because practice makes perfect.']
  ],
  events:[
   {year:'2026',date:'Sep 2026',type:'Invited talk',title:'Forecasting and Evaluating Vaccination Strategies: Hybrid Modeling of the 2025 Texas and U.S. Measles Outbreaks',venue:'Hudson Colloquium'},
