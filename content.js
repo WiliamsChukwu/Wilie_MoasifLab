@@ -12,8 +12,8 @@ window.SITE={
  research:[
   ['Mathematical Biology','Models of infectious disease transmission and population dynamics, including syphilis, measles, chlamydia, listeriosis, COVID-19, pneumonia, and foodborne disease.'],
   ['Optimal Control Theory','Intervention, vaccination, treatment, and resource-allocation strategies for public health systems.'],
-  ['Machine Learning','Interpretable and data-driven methods for diagnosis, forecasting, and biomedical decision support.'],
-  ['Computational Mathematics','Numerical simulation and analysis of nonlinear dynamical systems arising in biology and health.'],
+  ['Machine Learning and Data Science','Interpretable and data-driven methods for diagnosis, forecasting, and biomedical decision support.'],
+  ['Computational Mathematics and Statistics','Numerical simulation and analysis of nonlinear dynamical systems arising in biology and health.'],
   ['Data Analysis','Time-series, statistical, and computational analysis of real-world health data.'],
   ['Dynamical Systems and Multiscale Modeling','How individual behaviour, households, and population structure shape epidemic outcomes across scales.']
  ],
