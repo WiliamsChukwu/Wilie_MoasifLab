@@ -22,7 +22,7 @@ window.SITE={
   ['Forecasting and early warning','Time-series and hybrid modelling approaches for anticipating outbreak trajectories and evaluating vaccination and intervention scenarios.'],
   ['Machine learning for biomedical problems','Interpretable machine learning and statistical learning for health diagnosis and population-health questions.'],
   ['Foodborne and environmental transmission','Models linking contaminated food, vectors, households, and population-level infection dynamics.'],
-  ['Student research and computation','Mentored undergraduate and graduate projects that combine mathematical modelling, Python, MATLAB, R, and data analysis.'],
+  ['Student research and mentoring','Mentored undergraduate and graduate projects that combine mathematical modelling, Python, MATLAB, R, and data analysis.'],
  ],
  selectedProjects:[
   {title:'Forecasting and Modeling the Impact of COVID-19 Epidemic in South Africa and India',description:'COVID-19 modeling predicting the effect of pharmaceutical and non-pharmaceutical interventions.',image:'/projects/covid-south-africa-india.jpg',alt:'COVID-19 cumulative cases model graph',link:'https://www.hindawi.com/journals/cmmm/2022/3869330/'},
