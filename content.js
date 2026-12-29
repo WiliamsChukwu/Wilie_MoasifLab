@@ -49,7 +49,7 @@ window.SITE={
   ['MAT 1EA1 · Calculus of One Variable','University of Johannesburg · Differential and integral calculus of one variable.','∫'],
   ['APM 2A & APM 2B · Numerical Analysis','University of Johannesburg · Numerical methods and computational analysis.','≈']
  ],
- members:[['Raiba Chowhudry','MOSAIF Lab member'],['Andrew Dunford','MOSAIF Lab member'],['George Obaido','MOSAIF Lab member'],['Fatmawati','Associate member'],['Fola Agusto','Associate member']],
+ members:[['Raiba Chowhudry','MOSAIF Lab member'],['Andrew Dunford','MOSAIF Lab member'],['George Obaido','MOSAIF Lab member'],['Prof. Fola Agusto, KU','Associate member'],['Prof. Fatmawati, Airlangga','Associate member']],
  pillars:['Disease Modeling','Optimal Control','Health Data Analytics','Scientific AI','Training & Capacity Building'],
  publications:[
   {year:"2026",authors:"Gondim, A., Chukwu, C. W., Agusto, F. B., & Ologbonyo, J.",title:"Insights on United States cumulative measles cases during the 2026 outbreak using ARIMA and generalized linear models",venue:"Frontiers in Epidemiology, 6, 1921780",doi:"10.3389/fepid.2026.1921780",type:"Journal article",area:"Mathematical Biology"},
