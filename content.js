@@ -21,7 +21,7 @@ window.SITE={
   ['Infectious disease transmission and control','Mechanistic models for syphilis, measles, chlamydia, listeriosis, COVID-19, and other infections, with attention to reinfection, treatment pathways, vaccination, and behaviour.'],
   ['Forecasting and early warning','Time-series and hybrid modelling approaches for anticipating outbreak trajectories and evaluating vaccination and intervention scenarios.'],
   ['Machine learning for biomedical problems','Interpretable machine learning and statistical learning for health diagnosis and population-health questions.'],
-  ['Foodborne and environmental transmission','Models linking contaminated food, vectors, households, and population-level infection dynamics.'],
+  ['Foodborne disease and One Health','Models linking contaminated food, vectors, households, and population-level infection dynamics.'],
   ['Student research and mentoring','Mentored undergraduate and graduate projects that combine mathematical modelling, Python, MATLAB, R, and data analysis.'],
  ],
  selectedProjects:[
@@ -97,7 +97,6 @@ window.SITE={
   ['Editorial Board Member','Discover Public Health and BMC Infectious Diseases.'],
   ['Guest Editor','Journal of Biological Dynamics, Applied Sciences, and Science Progress.'],
   ['Conference leadership','Lead organizer of an AMS Sectional Meeting special session and co-organizer of a Society for Mathematical Biology minisymposium.'],
-  ['Research community','Mentoring, student research dissemination, and interdisciplinary collaboration across mathematics, public health, and data science.']
  ],
  specialIssues:[
   {title:'Beyond Outbreak Detection: Intelligent Surveillance, Predictive Analytics and Interventions',journal:'Infectious Disease Modelling',role:'2027 · Managing Guest Editor, with Folashade B. Agusto',deadline:'Submission deadline: July 30, 2027',link:'https://www.keaipublishing.com/en/journals/infectious-disease-modelling/call-for-papers/special-issue-on-beyond-outbreak-detection-intelligent-surveillance-predictive-analytics-and-interventions/'},
@@ -109,11 +108,11 @@ window.SITE={
  ],
  awards:[
   ['2026','COSM Summer Undergraduate Research Fellowship','Principal Investigator · $4,000 awarded'],
-  ['2026','AMS–Simons Travel Grant','$3,300 awarded'],
   ['2026','UNAIR Visiting Fellowship','$1,500 awarded'],
   ['2026','Society for Mathematical Biology Annual Meeting Travel Grant','$750 awarded'],
   ['2026','GSU Publication Assistance Fund','$700 awarded'],
-  ['2026','GSU New Faculty Travel Award','$310 awarded']
+  ['2026','GSU New Faculty Travel Award','$310 awarded'],
+  ['2024–2025','AMS–Simons Travel Grant','$5,000 awarded']
  ],
  mentoring:[
   ['Georgia Southern University','Supervised undergraduate research on chlamydia transmission dynamics and mentored student presentations at the COSM Summer Research Showcase.'],
