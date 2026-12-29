@@ -37,3 +37,4 @@
 .selected-projects article img{width:100%;height:190px;object-fit:contain;background:#fff;margin-bottom:14px}.talk-image{display:block;max-width:560px;width:100%;margin-top:14px;border:1px solid var(--line)}
 
 [hidden]{display:none!important}
+.filters{display:flex;gap:15px;flex-wrap:wrap}.event-group{padding-top:38px;padding-bottom:38px}
