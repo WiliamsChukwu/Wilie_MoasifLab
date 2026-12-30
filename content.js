@@ -23,7 +23,6 @@ window.SITE={
   ['Machine learning for biomedical problems','Interpretable machine learning and statistical learning for health diagnosis and population-health questions.'],
   ['Foodborne disease and One Health','Models linking contaminated food, vectors, households, and population-level infection dynamics.'],
   ['Postdoctoral research','Transmission models of HIV, HCV, and COVID-19 among people who inject drugs with Prof. Natasha Martin at UC San Diego; infectious-disease modeling with Prof. Fatmawati at Universitas Airlangga.'],
-  ['PhD thesis','Modelling listeriosis disease dynamics and its interventions, supervised by Prof. Farai Nyabadza at the University of Johannesburg.'],
   ['Computing and teaching software','Python, MATLAB, R, Mathematica, Maple, Sage, LaTeX, PKanalix, Monolix, Canvas, D2L, WebAssign, WeBWorK, and Blackboard Collaborate.'],
   ['Student research and mentoring','Mentored undergraduate and graduate projects that combine mathematical modelling, Python, MATLAB, R, and data analysis.'],
  ],
