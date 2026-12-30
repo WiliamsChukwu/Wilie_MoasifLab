@@ -54,7 +54,7 @@ window.SITE={
   ['APM 2A & APM 2B · Numerical Analysis','University of Johannesburg · Numerical methods and computational analysis.','≈']
   ,['STA101 · Statistics','University of Johannesburg · Introductory statistics.','∿']
  ],
- members:[['Raiba Chowhudry','Student member'],['Andrew Dunford','Student member'],['Dr. George Obaido, UC Berkeley','Collaborator'],['Prof. Fola Agusto, KU','Associate member'],['Prof. Fatmawati, Airlangga','Associate member']],
+ members:[['Raiba Chowhudry','Student member'],['Andrew Dunford','Student member'],['Dr. George Obaido, UC Berkeley','Collaborator'],['Prof. Fola Agusto, KU','Associate member'],['Prof. Fatmawati, Universitas Airlangga','Associate member']],
  news:[['2027','NAIRR Annual Meeting','Upcoming conference, March 20–25, 2027.'],['2026','New selected publications','Recent work includes measles, syphilis, campylobacteriosis, hepatitis C screening, and Global Burden of Disease studies.'],['2026','Edited special issues','Guest-editing special issues on intelligent surveillance, infectious-disease modeling and optimal control, and AI-driven healthcare.']],
  pillars:['Disease Modeling','Optimal Control','Health Data Analytics','Scientific AI','Training & Capacity Building'],
  publications:[
