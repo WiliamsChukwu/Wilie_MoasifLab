@@ -115,8 +115,6 @@ window.SITE={
   ['2021','Postdoctoral Fellow','Universitas Airlangga, Surabaya, Indonesia'],
   ['2019–2021','Lecturer','University of Johannesburg, South Africa'],
   ['2021','PhD in Applied Mathematics','University of Johannesburg, South Africa'],
-  ['2018','MSc in Applied Mathematics','University of Johannesburg, South Africa'],
-  ['2015','BSc in Mathematics and Applied Mathematics','University of South Africa']
  ],
  service:[
   ['Departmental and university service','Colloquium, Curriculum, Recruitment, and Statistical Consulting Unit committees at Georgia Southern University.'],
