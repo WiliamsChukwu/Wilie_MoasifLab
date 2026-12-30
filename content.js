@@ -37,7 +37,7 @@ window.SITE={
   ['MATH 2160 · Elementary Linear Algebra','Georgia Southern University · Vector spaces, linear transformations, and matrix methods.','[ ]'],
   ['MATH 2242 · Calculus II','Georgia Southern University · Integration, sequences and series, and applications.','∫'],
   ['STAT 1401 · Elementary Statistics','Georgia Southern University · Probability, inference, and data analysis.','∿'],
-  ['MATH 1113 · Pre-Calculus Mathematics','Georgia Southern University · Functions, trigonometry, and preparation for calculus.','ƒ'],
+  ['MATH 1113 · Pre-Calculus','Georgia Southern University · Functions, trigonometry, and preparation for calculus.','ƒ'],
   ['MATH 1111 · College Algebra','Georgia Southern University · Functions, equations, and quantitative problem solving.','ƒ'],
   ['MAT140 · Discrete Mathematics','DePaul University · Logic, combinatorics, and graph-theoretic reasoning.','◇'],
   ['MAT120 · Quantitative Reasoning','DePaul University · Mathematical reasoning for everyday and civic decision-making.','%'],
@@ -176,7 +176,7 @@ window.SITE={
   {year:'2022',date:'Oct 2022',type:'Keynote talk',topic:'Infectious Disease Modeling',title:'A Simulation Study of HIV/AIDS–Listeriosis Co-dynamics in the Human Population',venue:'Virtual International Research Outreach Programme (IROP-2022), Dong Thap University, Vietnam'}
  ],
  pages:{
- '/':{title:'Forecasting outbreaks. Informing interventions.',accent:'Informing interventions.',label:'MATHEMATICS × DATA × HEALTHIER SOCIETIES',desc:'Modeling. Learning. Healthier Futures.',intro:'Research at the intersection of mathematical biology, optimal control, machine learning, and computational mathematics—with applications to infectious disease dynamics and public health.'},
+ '/':{title:'Forecasting outbreaks. Informing intervention strategies through mathematical Epidemiology.',accent:'Informing intervention strategies through mathematical Epidemiology.',label:'MATHEMATICS × DATA × HEALTHIER SOCIETIES',desc:'Modeling. Learning. Healthier Futures.',intro:'Research at the intersection of mathematical biology, optimal control, machine learning, and computational mathematics—with applications to infectious disease dynamics and public health.'},
  '/about':{title:'About Me.',accent:'Me.',label:'MATHEMATICS × DATA × HEALTHIER SOCIETIES',desc:'Background and research interests',intro:'Assistant Professor of Mathematics at Georgia Southern University and Director of the MOSAIF Lab. He holds a PhD in Applied Mathematics.'},
  '/research':{title:'Mathematics for a Healthier World.',accent:'Healthier World.',label:'RESEARCH',desc:'Modeling. Learning. Healthier Futures.',intro:'Mathematical modeling, computational methods, statistics, and artificial intelligence can help us understand complex public health challenges. My work brings these tools together across infectious disease dynamics and biomedical applications.'},
  '/teaching':{title:'Mathematics for Real-World Impact.',accent:'Real-World Impact.',label:'TEACHING',desc:'Conceptual understanding. Computational thinking.',intro:'I help students build mathematical thinking, computational skills, and confidence through practice, feedback, and real-world problems — practice makes perfect.'},
