@@ -8,27 +8,27 @@ window.SITE={
  ],
  cv:{label:'Curriculum Vitae',file:'/downloads/Chidozie-Williams-Chukwu-CV.pdf',filename:'Chidozie-Williams-Chukwu-CV.pdf',format:'PDF · 5 pages',updated:'December 2026',description:'Appointments, education, teaching, selected publications, grants and fellowships, mentoring, talks, and professional service.'},
  intro:'I am a mathematician working at the interface of mathematics, computation, and public health. My research develops and applies mathematical models, data-driven methods, and optimal control to understand and address complex health challenges.',
- bio:'Chidozie Williams Chukwu is a mathematician and researcher working at the intersection of mathematics, computation, machine learning, and public health. His research focuses on developing and applying mathematical models, data-driven approaches, machine learning, and optimal control techniques to address complex public health challenges, particularly infectious diseases. He uses mathematical and computational tools to understand disease dynamics, forecast future trends, evaluate and predict the impact of intervention strategies, and inform evidence-based public health policy. His work bridges theoretical mathematics and real-world applications, contributing to innovative and sustainable solutions to pressing health challenges.',
+ bio:'Chidozie Williams Chukwu is a mathematician and researcher working at the intersection of mathematics, computation, machine learning, and public health. His research focuses on developing and applying mathematical models, data-driven approaches, machine learning, and optimal control techniques to address complex public health challenges, particularly infectious diseases. He uses mathematical and computational tools to understand disease dynamics, forecast trends, evaluate interventions and predict their impact, and inform evidence-based public health policy. His work bridges theoretical mathematics and real-world applications, contributing to innovative and sustainable solutions to pressing health challenges.',
  research:[
   ['Mathematical Biology','Models of infectious disease transmission and population dynamics, including syphilis, measles, chlamydia, listeriosis, COVID-19, pneumonia, and foodborne disease.'],
   ['Optimal Control Theory','Intervention, vaccination, treatment, and resource-allocation strategies for public health systems.'],
   ['Machine Learning and Data Science','Interpretable and data-driven methods for diagnosis, forecasting, and biomedical decision support.'],
   ['Computational Mathematics and Statistics','Numerical simulation and analysis of nonlinear dynamical systems arising in biology and health.'],
   ['Data Analysis','Time-series, statistical, and computational analysis of real-world health data.'],
-  ['Dynamical Systems and Multiscale Modeling','How individual behaviour, households, and population structure shape epidemic outcomes across scales.']
+  ['Dynamical Systems and Multiscale Modeling','How individual behavior, households, and population structure shape epidemic outcomes across scales.']
  ],
  projects:[
-  ['Infectious disease transmission and control','Mechanistic models for syphilis, measles, chlamydia, listeriosis, COVID-19, and other infections, with attention to reinfection, treatment pathways, vaccination, and behaviour.'],
-  ['Forecasting and early warning','Time-series and hybrid modelling approaches for anticipating outbreak trajectories and evaluating vaccination and intervention scenarios.'],
-  ['Machine learning for biomedical problems','Interpretable machine learning and statistical learning for health diagnosis and population-health questions.'],
+  ['Infectious Disease Transmission and Control','Mechanistic models for syphilis, measles, chlamydia, listeriosis, COVID-19, and other infections, with attention to reinfection, treatment pathways, vaccination, and behavior.'],
+  ['Forecasting and Early Warning','Time-series and hybrid modeling approaches for anticipating outbreak trajectories and evaluating vaccination and intervention scenarios.'],
+  ['Machine Learning for Biomedical Problems','Interpretable machine learning and statistical learning for health diagnosis and population-health questions.'],
   ['Foodborne disease and One Health','Models linking contaminated food, vectors, households, and population-level infection dynamics.'],
   ['Postdoctoral research','Transmission models of HIV, HCV, and COVID-19 among people who inject drugs with Prof. Natasha Martin at UC San Diego; infectious-disease modeling with Prof. Fatmawati at Universitas Airlangga.'],
   ['Computing and teaching software','Python, MATLAB, R, Mathematica, Maple, Sage, LaTeX, PKanalix, Monolix, Canvas, D2L, WebAssign, WeBWorK, and Blackboard Collaborate.'],
-  ['Student research and mentoring','Mentored undergraduate and graduate projects that combine mathematical modelling, Python, MATLAB, R, and data analysis.'],
+  ['Student Research and Mentoring','Mentored undergraduate and graduate projects that combine mathematical modeling, Python, MATLAB, R, and data analysis.'],
  ],
  selectedProjects:[
-  {title:'Forecasting and Modeling the Impact of COVID-19 Epidemic in South Africa and India',description:'COVID-19 modeling predicting the effect of pharmaceutical and non-pharmaceutical interventions.',image:'/projects/covid-south-africa-india.jpg',alt:'COVID-19 cumulative cases model graph',link:'https://www.hindawi.com/journals/cmmm/2022/3869330/'},
-  {title:'An Interpretable Machine Learning Approach for Hepatitis B Diagnosis',description:'Machine learning application to disease modeling of Hepatitis B diagnosis.',image:'/projects/hepatitis-b-roc.jpg',alt:'Hepatitis B diagnosis ROC curve',link:'https://www.mdpi.com/2076-3417/12/21/11127'},
+  {title:'Forecasting and Modeling the Impact of COVID-19 Epidemic in South Africa and India',description:'COVID-19 models predicting the effect of pharmaceutical and non-pharmaceutical interventions.',image:'/projects/covid-south-africa-india.jpg',alt:'COVID-19 cumulative cases model graph',link:'https://www.hindawi.com/journals/cmmm/2022/3869330/'},
+  {title:'An Interpretable Machine Learning Approach for Hepatitis B Diagnosis',description:'Applying machine learning to hepatitis B diagnosis.',image:'/projects/hepatitis-b-roc.jpg',alt:'Hepatitis B diagnosis ROC curve',link:'https://www.mdpi.com/2076-3417/12/21/11127'},
   {title:'Modelling Listeriosis Disease Dynamics and Its Interventions',description:'PhD project modeling human, environmental, and food-chain transmission and intervention strategies.',image:'/projects/listeriosis-transmission.jpg',alt:'Listeriosis transmission diagram',link:'https://www.proquest.com/docview/2616979972'}
  ],
  courses:[
@@ -95,7 +95,7 @@ window.SITE={
   {year:"2022",authors:"Obaido, G., Ogbuokiri, B., Swart, T. G., et al., & Chukwu, C. W.",title:"An interpretable machine learning approach for Hepatitis B diagnosis",venue:"Applied Sciences, 12(21), 11127",doi:"10.3390/app122111127",type:"Journal article",area:"Machine Learning"},
   {year:"2022",authors:"N’konzi, J. P. N., Nyabadza, F., & Chukwu, C. W.",title:"Effect of time-varying adherence to non-pharmaceutical interventions on the occurrence of multiple epidemic waves: A modeling study",venue:"Frontiers in Public Health, 10, 1087683",doi:"10.3389/fpubh.2022.1087683",type:"Journal article",area:"Mathematical Biology"},
   {year:"2022",authors:"Madubueze, C. E., Chiazuka, Z., & Chukwu, C. W.",title:"On the mathematical modeling of schistosomiasis transmission dynamics with heterogeneous intermediate host",venue:"Frontiers in Applied Mathematics and Statistics, 8, 1020161",doi:"10.3389/fams.2022.1020161",type:"Journal article",area:"Mathematical Biology"},
-  {year:"2022",authors:"Mbalilo, V. M., Chukwu, C. W., & Nyabadza, F.",title:"On the mathematical modelling and analysis of listeriosis from contaminated food products",venue:"AIP Conference Proceedings, 2498, 020023",doi:"10.1063/5.0082665",type:"Conference paper",area:"Mathematical Biology"},
+  {year:"2022",authors:"Mbalilo, V. M., Chukwu, C. W., & Nyabadza, F.",title:"On the mathematical modeling and analysis of listeriosis from contaminated food products",venue:"AIP Conference Proceedings, 2498, 020023",doi:"10.1063/5.0082665",type:"Conference paper",area:"Mathematical Biology"},
   {year:"2022",authors:"Tchoumi, S. Y., Chukwu, C. W., Diagne, M. L., et al.",title:"Optimal control of a two-group malaria transmission model with vaccination",venue:"Network Modeling Analysis in Health Informatics and Bioinformatics, 12, 7",doi:"10.1007/s13721-022-00403-0",type:"Journal article",area:"Optimal Control Theory"},
   {year:"2022",authors:"Adila, D., Dumbela, P. A., Tasman, H., Ndii, M. Z., Fatmawati, & Chukwu, C. W.",title:"Assessing the impact of relapse, reinfection and recrudescence on malaria eradication policy: A bifurcation and optimal control analysis",venue:"Tropical Medicine and Infectious Disease, 7(10), 263",doi:"10.3390/tropicalmed7100263",type:"Journal article",area:"Optimal Control Theory"},
   {year:"2022",authors:"Chukwu, C. W., Juga, M. L., Chazuka, Z., & Mushanyu, J.",title:"Mathematical analysis and sensitivity assessment of HIV/AIDS–listeriosis co-infection dynamics",venue:"International Journal of Applied and Computational Mathematics, 8, 251",doi:"10.1007/s40819-022-01458-3",type:"Journal article",area:"Mathematical Biology"},
@@ -134,24 +134,24 @@ window.SITE={
   {title:'Mathematical Biology and Its Applications to Disease Modeling',journal:'Mathematics',role:'2024 · Guest Editor',link:'https://www.mdpi.com/journal/mathematics/special_issues/1QZZ97K51A'},
  ],
  awards:[
-  ['2026','COSM Summer Undergraduate Research Fellowship','Principal Investigator · $4,000 awarded'],
-  ['2026','UNAIR Visiting Fellowship','$1,500 awarded'],
+  ['2026','College of Science and Mathematics (COSM) Summer Undergraduate Research Fellowship','Principal Investigator · $4,000 awarded'],
+  ['2026','Universitas Airlangga (UNAIR) Visiting Fellowship','$1,500 awarded'],
   ['2026','Society for Mathematical Biology Annual Meeting Travel Grant','$750 awarded'],
   ['2026','GSU Publication Assistance Fund','$700 awarded'],
   ['2026','GSU New Faculty Travel Award','$310 awarded'],
   ['2024–2025','AMS–Simons Travel Grant','$5,000 awarded'],
   ['2024','Wake Forest University Provost Funding','$2,000 awarded'],
-  ['2023','ICERM Travel Support','$1,040 awarded'],
+  ['2023','Institute for Computational and Experimental Research in Mathematics (ICERM) Travel Support','$1,040 awarded'],
   ['2023','Wake Forest University Faculty Development Funding','$1,000 awarded'],
   ['2023','Wake Forest University Provost Travel Fund','$1,000 awarded'],
   ['2021','Symomath Conference Publication Grant','Awarded'],
-  ['2015–2021','University of Johannesburg Postgraduate Scholarships','URC PhD International Scholarship, Global Excellence Scholarship, Faculty of Science top-up and merit bursary, and NRF Scarce Skills Scholarship']
+  ['2015–2021','University of Johannesburg Postgraduate Scholarships','University Research Committee (URC) PhD International Scholarship, Global Excellence Scholarship, Faculty of Science top-up and merit bursary, and National Research Foundation (NRF) Scarce Skills Scholarship']
  ],
  mentoring:[
   ['Georgia Southern University','Supervised undergraduate research on chlamydia transmission dynamics and mentored student presentations at the COSM Summer Research Showcase.'],
-  ['DePaul University','Mentored undergraduate teams on data-analytic modelling of U.S. incarceration trends and the opioid epidemic.'],
+  ['DePaul University','Mentored undergraduate teams on data-analytic modeling of U.S. incarceration trends and the opioid epidemic.'],
   ['Wake Forest University','Mentored undergraduate projects on listeriosis dynamics, measles time-series forecasting, and syphilis transmission.'],
-  ['Graduate mentoring','Co-supervised graduate research in mathematical modelling and statistical learning, including multinomial logistic regression and MSc research at AIMS Ghana and AIMS South Africa on public-health campaigns and alcoholism, saturated treatment, fear in COVID-19 dynamics, and selective HIV/AIDS treatment for immigrant populations in Botswana.'],
+  ['Graduate Mentoring','Co-supervised graduate research in mathematical modeling and statistical learning, including multinomial logistic regression and MSc research at AIMS Ghana and AIMS South Africa on public-health campaigns and alcoholism, saturated treatment, fear in COVID-19 dynamics, and selective HIV/AIDS treatment for immigrant populations in Botswana.'],
   ['Student dissemination','Mentored undergraduate and graduate presentations at research showcases and conferences in biomathematics, population biology, and community-engaged research.'],
  ],
  events:[
@@ -176,14 +176,14 @@ window.SITE={
   {year:'2022',date:'Oct 2022',type:'Keynote talk',topic:'Infectious Disease Modeling',title:'A Simulation Study of HIV/AIDS–Listeriosis Co-dynamics in the Human Population',venue:'Virtual International Research Outreach Programme (IROP-2022), Dong Thap University, Vietnam'}
  ],
  pages:{
- '/':{title:'Forecasting outbreaks. Informing intervention strategies through mathematical Epidemiology.',accent:'Informing intervention strategies through mathematical Epidemiology.',label:'MATHEMATICS × DATA × HEALTHIER SOCIETIES',desc:'Modeling. Learning. Healthier Futures.',intro:'Research at the intersection of mathematical biology, optimal control, machine learning, and computational mathematics—with applications to infectious disease dynamics and public health.'},
+ '/':{title:'Forecasting outbreaks. Informing intervention strategies through mathematical epidemiology.',accent:'Informing intervention strategies through mathematical epidemiology.',label:'MATHEMATICS × DATA × HEALTHIER SOCIETIES',desc:'Modeling. Learning. Healthier Futures.',intro:'Research at the intersection of mathematical biology, optimal control, machine learning, and computational mathematics—with applications to infectious disease dynamics and public health.'},
  '/about':{title:'About Me.',accent:'Me.',label:'MATHEMATICS × DATA × HEALTHIER SOCIETIES',desc:'Background and research interests',intro:'Assistant Professor of Mathematics at Georgia Southern University and Director of the MOSAIF Lab. He holds a PhD in Applied Mathematics.'},
  '/research':{title:'Mathematics for a Healthier World.',accent:'Healthier World.',label:'RESEARCH',desc:'Modeling. Learning. Healthier Futures.',intro:'Mathematical modeling, computational methods, statistics, and artificial intelligence can help us understand complex public health challenges. My work brings these tools together across infectious disease dynamics and biomedical applications.'},
  '/teaching':{title:'Mathematics for Real-World Impact.',accent:'Real-World Impact.',label:'TEACHING',desc:'Conceptual understanding. Computational thinking.',intro:'I help students build mathematical thinking, computational skills, and confidence through practice, feedback, and real-world problems — practice makes perfect.'},
  '/service-outreach':{title:'Mathematics Beyond the Classroom.',accent:'Beyond the Classroom.',label:'SERVICE & OUTREACH',desc:'Academic and community engagement',intro:'Committee service, editorial work, conference leadership, and mentoring connect my research and teaching with the wider scientific community.'},
- '/awards':{title:'Recognizing Excellence.',accent:'Excellence.',label:'AWARDS',desc:'Grants, fellowships, and research support',intro:'Selected grants, fellowships, travel awards, and research support recognising work in mathematical biology, student research, and scholarly dissemination.'},
- '/mentoring':{title:'Inspiring the Next Generation.',accent:'Next Generation.',label:'MENTORING',desc:'Growing independent researchers',intro:'I mentor undergraduate and graduate researchers in mathematical modelling, computation, data analysis, and scientific communication.'},
- '/conferences-workshops':{title:'Connecting Ideas. Advancing Science.',accent:'Advancing Science.',label:'CONFERENCES & WORKSHOPS',desc:'Talks, seminars, and scientific exchange',intro:'Selected invited talks, seminars, conference presentations, and scientific sessions I have organised.'},
+ '/awards':{title:'Recognizing Excellence.',accent:'Excellence.',label:'AWARDS',desc:'Grants, fellowships, and research support',intro:'Selected grants, fellowships, travel awards, and research support recognizing work in mathematical biology, student research, and scholarly dissemination.'},
+ '/mentoring':{title:'Inspiring the Next Generation.',accent:'Next Generation.',label:'MENTORING',desc:'Growing independent researchers',intro:'I mentor undergraduate and graduate researchers in mathematical modeling, computation, data analysis, and scientific communication.'},
+ '/conferences-workshops':{title:'Connecting Ideas. Advancing Science.',accent:'Advancing Science.',label:'CONFERENCES & WORKSHOPS',desc:'Talks, seminars, and scientific exchange',intro:'Selected invited talks, seminars, conference presentations, and scientific sessions I have organized.'},
  '/downloads':{title:'Download CV.',accent:'CV.',label:'DOWNLOAD CV',desc:'Curriculum vitae and academic profiles',intro:'Download my current curriculum vitae and find links to my academic profiles.'},
  '/mosaif-lab':{title:'Mathematics. Intelligence. Health.',accent:'Intelligence. Health.',label:'MOSAIF LAB',desc:'Modeling, One Health, Scientific AI and Forecasting',intro:'MOSAIF Lab brings mathematical modeling, optimal control, data analysis, and machine learning to public health and biomedical applications. The lab’s work connects rigorous methods with questions that matter for healthier societies.'}
  }
