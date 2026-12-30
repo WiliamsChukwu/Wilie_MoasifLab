@@ -27,9 +27,9 @@ window.SITE={
   ['Student research and mentoring','Mentored undergraduate and graduate projects that combine mathematical modeling, Python, MATLAB, R, and data analysis.'],
  ],
  selectedProjects:[
-  {title:'Forecasting and Modeling the Impact of COVID-19 Epidemic in South Africa and India',description:'COVID-19 models predicting the effect of pharmaceutical and non-pharmaceutical interventions.',image:'/projects/covid-south-africa-india.jpg',alt:'COVID-19 cumulative cases model graph',link:'https://www.hindawi.com/journals/cmmm/2022/3869330/'},
+  {title:'Forecasting and Modeling the Impact of COVID-19 Epidemic in South Africa and India',description:'COVID-19 models predicting the effect of pharmaceutical and non-pharmaceutical interventions.',image:'/projects/covid-south-africa-india.jpg',alt:'COVID-19 cumulative cases model graph',link:'https://doi.org/10.1155/2022/3869330'},
   {title:'An Interpretable Machine Learning Approach for Hepatitis B Diagnosis',description:'Applying machine learning to hepatitis B diagnosis.',image:'/projects/hepatitis-b-roc.jpg',alt:'Hepatitis B diagnosis ROC curve',link:'https://www.mdpi.com/2076-3417/12/21/11127'},
-  {title:'Modelling Listeriosis Disease Dynamics and Its Interventions',description:'PhD project modeling human, environmental, and food-chain transmission and intervention strategies.',image:'/projects/listeriosis-transmission.jpg',alt:'Listeriosis transmission diagram',link:'https://www.proquest.com/docview/2616979972'}
+  {title:'Modelling Listeriosis Disease Dynamics and Its Interventions',description:'PhD project modeling human, environmental, and food-chain transmission and intervention strategies.',image:'/projects/listeriosis-transmission.jpg',alt:'Listeriosis transmission diagram',link:'https://doi.org/10.1080/17517575.2021.2019240'}
  ],
  courses:[
   ['MATH 4890 · Computational Epidemiology','Georgia Southern University · Mathematical modeling and data analysis of infectious diseases.','⌁'],
@@ -54,7 +54,8 @@ window.SITE={
   ['APM 2A & APM 2B · Numerical Analysis','University of Johannesburg · Numerical methods and computational analysis.','≈']
   ,['STA101 · Statistics','University of Johannesburg · Introductory statistics.','∿']
  ],
- members:[['Raiba Chowhudry','MOSAIF Lab member'],['Andrew Dunford','MOSAIF Lab member'],['George Obaido','MOSAIF Lab member'],['Prof. Fola Agusto, KU','Associate member'],['Prof. Fatmawati, Airlangga','Associate member']],
+ members:[['Raiba Chowhudry','Research member'],['Andrew Dunford','Research member'],['Dr. George Obaido, UC Berkeley','MOSAIF Lab member'],['Prof. Fola Agusto, KU','Associate member'],['Prof. Fatmawati, Airlangga','Associate member']],
+ news:[['2027','NAIRR Annual Meeting','Upcoming conference, March 20–25, 2027.'],['2026','New selected publications','Recent work includes measles, syphilis, campylobacteriosis, hepatitis C screening, and Global Burden of Disease studies.'],['2026','Edited special issues','Guest-editing special issues on intelligent surveillance, infectious-disease modeling and optimal control, and AI-driven healthcare.']],
  pillars:['Disease Modeling','Optimal Control','Health Data Analytics','Scientific AI','Training & Capacity Building'],
  publications:[
   {year:"2026",authors:"Gondim, A., Chukwu, C. W., Agusto, F. B., & Ologbonyo, J.",title:"Insights on United States cumulative measles cases during the 2026 outbreak using ARIMA and generalized linear models",venue:"Frontiers in Epidemiology, 6, 1921780",doi:"10.3389/fepid.2026.1921780",type:"Journal article",area:"Mathematical Biology"},
@@ -129,7 +130,7 @@ window.SITE={
  specialIssues:[
   {title:'Beyond Outbreak Detection: Intelligent Surveillance, Predictive Analytics and Interventions',journal:'Infectious Disease Modelling',role:'2027 · Managing Guest Editor, with Folashade B. Agusto',deadline:'Submission deadline: July 30, 2027',link:'https://www.keaipublishing.com/en/journals/infectious-disease-modelling/call-for-papers/special-issue-on-beyond-outbreak-detection-intelligent-surveillance-predictive-analytics-and-interventions/'},
   {title:'Advances in Mathematical Modeling and Optimal Control of Infectious Diseases',journal:'Journal of Biological Dynamics',role:'Lead Guest Editor · May 2026–present',deadline:'Submission deadline: May 30, 2027',link:'https://www.tandfonline.com/journals/tjbd20/special-issues'},
-  {title:'AI-Driven Healthcare',journal:'Applied Sciences',role:'2026 · Guest Editor, with George Obaido',link:'https://www.mdpi.com/journal/applsci/special_issues/M8I68904AW'},
+  {title:'AI-Driven Healthcare',journal:'Applied Sciences',role:'2026 · Guest Editor, with George Obaido',deadline:'Submission deadline: February 10, 2027',link:'https://www.mdpi.com/journal/applsci/special_issues/M8I68904AW'},
   {title:'Computational and Modeling Approaches for Infectious Disease Control and Therapeutics',journal:'Science Progress (SAGE)',role:'Lead Guest Editor · June 2025–June 2026',link:'https://journals.sagepub.com/toc/SCI/current'},
   {title:'Mathematical Biology and Its Applications to Disease Modeling',journal:'Mathematics',role:'2024 · Guest Editor',link:'https://www.mdpi.com/journal/mathematics/special_issues/1QZZ97K51A'},
  ],
