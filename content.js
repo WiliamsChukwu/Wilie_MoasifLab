@@ -18,13 +18,13 @@ window.SITE={
   ['Dynamical Systems and Multiscale Modeling','How individual behavior, households, and population structure shape epidemic outcomes across scales.']
  ],
  projects:[
-  ['Infectious Disease Transmission and Control','Mechanistic models for syphilis, measles, chlamydia, listeriosis, COVID-19, and other infections, with attention to reinfection, treatment pathways, vaccination, and behavior.'],
-  ['Forecasting and Early Warning','Time-series and hybrid modeling approaches for anticipating outbreak trajectories and evaluating vaccination and intervention scenarios.'],
-  ['Machine Learning for Biomedical Problems','Interpretable machine learning and statistical learning for health diagnosis and population-health questions.'],
+  ['Infectious disease transmission and control','Mechanistic models for syphilis, measles, chlamydia, listeriosis, COVID-19, and other infections, with attention to reinfection, treatment pathways, vaccination, and behavior.'],
+  ['Forecasting and early warning','Time-series and hybrid modeling approaches for anticipating outbreak trajectories and evaluating vaccination and intervention scenarios.'],
+  ['Machine learning for biomedical problems','Interpretable machine learning and statistical learning for health diagnosis and population-health questions.'],
   ['Foodborne disease and One Health','Models linking contaminated food, vectors, households, and population-level infection dynamics.'],
   ['Postdoctoral research','Transmission models of HIV, HCV, and COVID-19 among people who inject drugs with Prof. Natasha Martin at UC San Diego; infectious-disease modeling with Prof. Fatmawati at Universitas Airlangga.'],
   ['Computing and teaching software','Python, MATLAB, R, Mathematica, Maple, Sage, LaTeX, PKanalix, Monolix, Canvas, D2L, WebAssign, WeBWorK, and Blackboard Collaborate.'],
-  ['Student Research and Mentoring','Mentored undergraduate and graduate projects that combine mathematical modeling, Python, MATLAB, R, and data analysis.'],
+  ['Student research and mentoring','Mentored undergraduate and graduate projects that combine mathematical modeling, Python, MATLAB, R, and data analysis.'],
  ],
  selectedProjects:[
   {title:'Forecasting and Modeling the Impact of COVID-19 Epidemic in South Africa and India',description:'COVID-19 models predicting the effect of pharmaceutical and non-pharmaceutical interventions.',image:'/projects/covid-south-africa-india.jpg',alt:'COVID-19 cumulative cases model graph',link:'https://www.hindawi.com/journals/cmmm/2022/3869330/'},
