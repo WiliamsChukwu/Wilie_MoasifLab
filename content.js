@@ -116,7 +116,7 @@ window.SITE={
   ['2019–2021','Lecturer','University of Johannesburg, South Africa'],
   ['2021','PhD in Applied Mathematics','University of Johannesburg, South Africa'],
   ['2018','MSc in Applied Mathematics','University of Johannesburg, South Africa'],
-  ['2014','BSc in Mathematics and Applied Mathematics','University of South Africa']
+  ['2015','BSc in Mathematics and Applied Mathematics','University of South Africa']
  ],
  service:[
   ['Departmental and university service','Colloquium, Curriculum, Recruitment, and Statistical Consulting Unit committees at Georgia Southern University.'],
@@ -134,7 +134,6 @@ window.SITE={
   {title:'AI-Driven Healthcare',journal:'Applied Sciences',role:'2026 · Guest Editor, with George Obaido',link:'https://www.mdpi.com/journal/applsci/special_issues/M8I68904AW'},
   {title:'Computational and Modeling Approaches for Infectious Disease Control and Therapeutics',journal:'Science Progress (SAGE)',role:'Lead Guest Editor · June 2025–June 2026',link:'https://journals.sagepub.com/toc/SCI/current'},
   {title:'Mathematical Biology and Its Applications to Disease Modeling',journal:'Mathematics',role:'2024 · Guest Editor',link:'https://www.mdpi.com/journal/mathematics/special_issues/1QZZ97K51A'},
-  {title:'Mathematical and Fractional-Order Modeling for Infectious and Non-Infectious Diseases',journal:'Fractal and Fractional',role:'2023 · Guest Editor, with Fatmawati',link:'https://www.mdpi.com/journal/fractalfract/special_issues/MFOMINDE'}
  ],
  awards:[
   ['2026','COSM Summer Undergraduate Research Fellowship','Principal Investigator · $4,000 awarded'],
