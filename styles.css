@@ -38,3 +38,5 @@
 
 [hidden]{display:none!important}
 .filters{display:flex;gap:15px;flex-wrap:wrap}.event-group{padding-top:38px;padding-bottom:38px}
+.lab-logo{max-width:360px;padding:12px}
+@media(max-width:600px){.lab-logo{max-width:300px}}
