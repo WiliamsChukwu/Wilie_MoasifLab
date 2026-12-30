@@ -154,8 +154,7 @@ window.SITE={
   ['Georgia Southern University','Supervised undergraduate research on chlamydia transmission dynamics and mentored student presentations at the COSM Summer Research Showcase.'],
   ['DePaul University','Mentored undergraduate teams on data-analytic modelling of U.S. incarceration trends and the opioid epidemic.'],
   ['Wake Forest University','Mentored undergraduate projects on listeriosis dynamics, measles time-series forecasting, and syphilis transmission.'],
-  ['AIMS graduate mentoring','Co-supervised MSc research at AIMS Ghana and AIMS South Africa on public-health campaigns and alcoholism, saturated treatment, fear in COVID-19 dynamics, and selective HIV/AIDS treatment for immigrant populations in Botswana.'],
-  ['Graduate mentoring','Co-supervised graduate research in mathematical modelling and statistical learning, including multinomial logistic regression.'],
+  ['Graduate mentoring','Co-supervised graduate research in mathematical modelling and statistical learning, including multinomial logistic regression and MSc research at AIMS Ghana and AIMS South Africa on public-health campaigns and alcoholism, saturated treatment, fear in COVID-19 dynamics, and selective HIV/AIDS treatment for immigrant populations in Botswana.'],
   ['Student dissemination','Mentored undergraduate and graduate presentations at research showcases and conferences in biomathematics, population biology, and community-engaged research.'],
  ],
  events:[
