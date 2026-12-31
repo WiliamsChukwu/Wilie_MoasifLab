@@ -118,6 +118,7 @@ window.SITE={
   ['2022','Postdoctoral Research Scholar','University of California, San Diego'],
   ['2021','Postdoctoral Fellow','Universitas Airlangga, Surabaya, Indonesia'],
   ['2019–2021','Lecturer','University of Johannesburg, South Africa'],
+  ['2015–2019','Independent Contractor','University of South Africa, South Africa'],
   ['2021','PhD in Applied Mathematics','University of Johannesburg, South Africa'],
  ],
  service:[
