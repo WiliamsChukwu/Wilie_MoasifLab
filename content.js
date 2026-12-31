@@ -1,6 +1,6 @@
 /* Verified academic content for williamschukwu.com. Update publications, courses, talks, and service here. */
 window.SITE={
- name:'Chidozie Williams Chukwu, PhD', title:'Assistant Professor of Mathematics', department:'Department of Mathematical Sciences', university:'Georgia Southern University', location:'Statesboro, Georgia', email:'cchukwu@georgiasouthern.edu',
+ name:'Chidozie Williams Chukwu', title:'Assistant Professor of Mathematics', department:'Department of Mathematical Sciences', university:'Georgia Southern University', location:'Statesboro, Georgia', email:'cchukwu@georgiasouthern.edu',
  profiles:[
   ['Google Scholar','https://scholar.google.com/citations?hl=en&user=Z1VbCX8AAAAJ'],
   ['ORCID','https://orcid.org/0000-0002-2780-5357'],

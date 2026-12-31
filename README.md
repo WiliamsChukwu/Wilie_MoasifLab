@@ -1,4 +1,4 @@
-# Chidozie Williams Chukwu, PhD — academic website
+# Chidozie Williams Chukwu — academic website
 
 Live site: https://williamschukwu.com/
 
