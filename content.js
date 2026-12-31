@@ -113,6 +113,7 @@ window.SITE={
  timeline:[
   ['2025–present','Assistant Professor of Mathematics','Georgia Southern University, Statesboro, Georgia'],
   ['2024–2025','Assistant Teaching Professor','DePaul University, Chicago, Illinois'],
+  ['2024–2025','Instructor, Quantitative Reasoning Lab','DePaul University, Chicago, Illinois'],
   ['2022–2024','Visiting Assistant Professor of Mathematics','Wake Forest University, North Carolina'],
   ['2022','Postdoctoral Research Scholar','University of California, San Diego'],
   ['2021','Postdoctoral Fellow','Universitas Airlangga, Surabaya, Indonesia'],
